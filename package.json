@@ -1,0 +1,17 @@
+{
+  "name": "local-connect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Connect - Production-ready Local Services Marketplace for Indian Tier-2 & Tier-3 Cities",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  }
+}
